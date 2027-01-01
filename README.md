@@ -1,39 +1,51 @@
-# Personal Engineering Portfolio
+# Sleepysphere — Personal Engineering Portfolio
 
-A responsive, static portfolio built with HTML, CSS, and vanilla JavaScript. It is designed for GitHub Pages and requires no build step.
+A personal portfolio website showcasing my academic background, engineering interests, technical skills, projects, and professional experience.
 
-## 1. Customize before publishing
+**Live Website:** https://sleepysphere.github.io  
+**GitHub Repository:** https://github.com/sleepysphere/sleepysphere.github.io
 
-Search the project for these placeholders and replace them:
+---
 
-- `Your Name` — your preferred professional name.
-- `your.email@example.com` — your public contact email.
-- `yourusername` — your GitHub and LinkedIn usernames.
-- `assets/documents/CV.pdf` — add your actual CV PDF at this path.
-- Project repository links — replace the `href="#"` values with real public repositories, or remove the links until ready.
-- Project descriptions and skills — verify that every statement accurately represents your experience.
+## Overview
 
-The profile image folder is optional; the current design uses an abstract CSS illustration and does not require a photo.
+This project is a responsive, static personal portfolio developed using HTML5, CSS3, and vanilla JavaScript.
 
-## 2. Preview locally
+The website serves as a central place to present my work and interests across several areas of computer science and engineering, including:
 
-Open `index.html` directly in a browser, or use the VS Code Live Server extension. There is no dependency installation or build command.
+- Software Engineering
+- Cloud Computing
+- Robotics and Autonomous Systems
 
-## 3. Publish with GitHub Pages
+It is hosted using GitHub Pages and does not require a backend server, database, or build process.
 
-1. Create a GitHub repository named `YOUR_GITHUB_USERNAME.github.io`.
-2. Upload the contents of this folder to the repository root (not the parent folder).
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then save.
-6. Wait for the deployment to finish. Your site should be available at `https://YOUR_GITHUB_USERNAME.github.io`.
+## Technology Stack
 
-GitHub Pages is free for public repositories on GitHub Free. Keep the repository public for this straightforward free setup. Check GitHub's current plan and Pages documentation before changing repository visibility or adding features.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure and content |
+| CSS3 | Styling, layout, animations, and responsiveness |
+| JavaScript | Interactive navigation and dynamic elements |
+| Google Fonts | Typography |
+| Git | Version control |
+| GitHub Pages | Static website hosting |
 
-## 4. Before sharing with recruiters
+No JavaScript frameworks, backend services, or paid hosting providers are required.
 
-- Test on a phone and desktop.
-- Check every link and the downloadable CV.
-- Remove any skill you cannot confidently explain.
-- Add evidence for projects: screenshots, architecture diagrams, README files, and your exact contributions.
-- Do not publish private credentials, access keys, personal addresses, or confidential coursework.
+### CV
+
+https://sleepysphere.github.io/assets/documents/CV.pdf
+
+---
+
+## License
+
+This repository contains my personal portfolio website and its associated content.
+
+Unless otherwise specified, personal photographs, CV materials, and original portfolio content are not granted for redistribution or reuse.
+
+---
+
+**Designed and developed by Sleepysphere.**
+
+*Building systems. Understanding how they work.*
